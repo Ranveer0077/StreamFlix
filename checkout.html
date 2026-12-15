@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo Checkout - StreamFlix</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="checkout">
+  <!-- Dynamic Navbar Header -->
+  <header id="app-header"></header>
+
+  <main class="container page-section">
+    <div class="section-header" style="margin-top: 1rem;">
+      <div class="section-title-wrap">
+        <div class="section-title-bar"></div>
+        <h1 class="section-title">Simulated Checkout</h1>
+      </div>
+      <a href="subscriptions.html" class="section-view-all">&larr; Change Plan</a>
+    </div>
+
+    <div class="demo-notice-banner">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+      </svg>
+      <div>
+        <strong>Simulated Payment Environment (Demo Only):</strong> No real payment is processed and no money is transferred. For your security, real card numbers, CVV, UPI PINs, or banking passwords are <strong>never collected or stored</strong>. Code is structured for future Razorpay + Node.js backend integration.
+      </div>
+    </div>
+
+    <!-- Dynamic Checkout or Confirmation View -->
+    <div id="checkout-root"></div>
+  </main>
+
+  <!-- Dynamic Footer -->
+  <div id="app-footer"></div>
+
+  <!-- Data Layer Scripts -->
+  <script src="data/movies.js"></script>
+  <script src="data/series.js"></script>
+  <script src="data/users.js"></script>
+  <script src="data/plans.js"></script>
+
+  <!-- Core JavaScript Modules -->
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/subscription.js"></script>
+  <script src="js/payment.js"></script>
+  <script src="js/watchlist.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/movies.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StreamFlix - Watch Movies & Web Series Online</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Brand StreamFlix Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%238b5cf6'/><stop offset='100%25' stop-color='%23ff2a5f'/></linearGradient></defs><path fill='url(%23g)' d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>" />
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="home">
+  <!-- Dynamic Navbar Header Injection -->
+  <header id="app-header"></header>
+
+  <main>
+    <!-- Dynamic Hero Spotlight Banner -->
+    <div id="hero-spotlight-container"></div>
+
+    <!-- Trending Carousel Row -->
+    <section class="container page-section" id="trending-carousel-container"></section>
+
+    <!-- Popular Movies Grid -->
+    <section class="container page-section" id="popular-movies-container"></section>
+
+    <!-- Popular Web Series Grid -->
+    <section class="container page-section" id="popular-series-container"></section>
+
+    <!-- Recommended Grid -->
+    <section class="container page-section" id="recommended-container"></section>
+  </main>
+
+  <!-- Dynamic Footer Injection -->
+  <div id="app-footer"></div>
+
+  <!-- Data Layer Scripts -->
+  <script src="data/movies.js"></script>
+  <script src="data/series.js"></script>
+  <script src="data/users.js"></script>
+  <script src="data/plans.js"></script>
+
+  <!-- Core JavaScript Modules -->
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/subscription.js"></script>
+  <script src="js/payment.js"></script>
+  <script src="js/watchlist.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/movies.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

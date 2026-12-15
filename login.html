@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In - StreamFlix</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="login">
+  <!-- Dynamic Navbar Header -->
+  <header id="app-header"></header>
+
+  <main class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1 class="auth-title">Welcome Back</h1>
+        <p class="auth-subtitle">Sign in to your StreamFlix account</p>
+      </div>
+
+      <!-- Demo Credentials Callout -->
+      <div style="background: rgba(139, 92, 246, 0.12); border: 1px solid var(--border-accent); padding: 0.8rem 1rem; border-radius: var(--radius-md); margin-bottom: 1.5rem; font-size: var(--font-size-xs); color: var(--text-secondary);">
+        <strong style="color: var(--accent-purple); display: block; margin-bottom: 0.2rem;">Demo Account Credentials:</strong>
+        Email: <code style="color: #fff;">user@streamflix.com</code><br/>
+        Password: <code style="color: #fff;">password123</code>
+        <div style="margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px solid var(--border-subtle); color: var(--text-muted);">
+          Admin access uses role-based control without hardcoded credentials. Visit <a href="admin.html" style="color: var(--accent-purple); font-weight: 600;">Admin Portal</a> for first-time demo admin setup.
+        </div>
+      </div>
+
+      <div id="login-error-alert" style="display: none; background: rgba(239, 68, 68, 0.15); border: 1px solid rgba(239, 68, 68, 0.3); color: var(--color-danger); padding: 0.75rem 1rem; border-radius: var(--radius-md); font-size: var(--font-size-sm); margin-bottom: 1.25rem;"></div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label class="form-label" for="login-email">Email Address</label>
+          <input type="email" id="login-email" class="form-input" placeholder="user@streamflix.com" required value="user@streamflix.com" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <input type="password" id="login-password" class="form-input" placeholder="••••••••" required value="password123" />
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem; padding: 0.8rem;">
+          Sign In
+        </button>
+      </form>
+
+      <div style="text-align: center; margin-top: 1.5rem; font-size: var(--font-size-sm); color: var(--text-secondary);">
+        New to StreamFlix? <a href="signup.html" style="color: var(--accent-purple); font-weight: 700;">Create an account</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Dynamic Footer -->
+  <div id="app-footer"></div>
+
+  <!-- Data Layer Scripts -->
+  <script src="data/movies.js"></script>
+  <script src="data/series.js"></script>
+  <script src="data/users.js"></script>
+  <script src="data/plans.js"></script>
+
+  <!-- Core JavaScript Modules -->
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/subscription.js"></script>
+  <script src="js/payment.js"></script>
+  <script src="js/watchlist.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/movies.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

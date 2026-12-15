@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscription Plans - StreamFlix</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="subscriptions">
+  <!-- Dynamic Navbar Header -->
+  <header id="app-header"></header>
+
+  <main class="container page-section">
+    <div class="plans-hero">
+      <span class="badge badge-type">StreamFlix Membership</span>
+      <h1 class="plans-hero-title">Upgrade Your <span class="text-gradient">Streaming Experience</span></h1>
+      <p class="plans-hero-subtitle">
+        Pick a flexible monthly plan tailored to your screen quality and device needs. Instant demo activation with simulated checkout.
+      </p>
+    </div>
+
+    <!-- Current User Plan Banner (rendered dynamically when signed in) -->
+    <div id="current-plan-banner"></div>
+
+    <!-- Three Pricing Cards Grid -->
+    <div class="pricing-grid" id="pricing-cards-container"></div>
+
+    <!-- Plan Feature Notes -->
+    <div class="demo-notice-banner">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;">
+        <circle cx="12" cy="12" r="10"></circle>
+        <line x1="12" y1="16" x2="12" y2="12"></line>
+        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+      </svg>
+      <div>
+        <strong>Demo Mode Notice:</strong> Subscriptions and payments in this frontend build are simulated in browser <code>LocalStorage</code> for project demonstration. Production billing requires a backend server with Razorpay webhook &amp; signature verification.
+      </div>
+    </div>
+  </main>
+
+  <!-- Dynamic Footer -->
+  <div id="app-footer"></div>
+
+  <!-- Data Layer Scripts -->
+  <script src="data/movies.js"></script>
+  <script src="data/series.js"></script>
+  <script src="data/users.js"></script>
+  <script src="data/plans.js"></script>
+
+  <!-- Core JavaScript Modules -->
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/subscription.js"></script>
+  <script src="js/payment.js"></script>
+  <script src="js/watchlist.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/movies.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
